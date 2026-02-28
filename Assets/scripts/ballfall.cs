@@ -3,7 +3,7 @@ using UnityEngine;
 public class RotateSphere : MonoBehaviour
 {
     // Скорость вращения (можно менять прямо в Unity)
-    public float rotationSpeed = 100f;
+    public float rotationSpeed = 200f;
 
     void Update()
     {
